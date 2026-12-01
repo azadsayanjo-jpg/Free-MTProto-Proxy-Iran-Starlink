@@ -1,0 +1,3 @@
+tg://webproxy?server=roya-dream15.shop&secret=dd3b1c583d2b21f0412e84b9500d48b699
+tg://webproxy?server=roya-dream9.shop&secret=dd8e3e4d15d16214e97a1303027ed958a0
+tg://webproxy?server=roya-dream12.shop&secret=dd91aac89dfeeed089640c4e3aec24b5dc
