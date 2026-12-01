@@ -11,12 +11,12 @@
 
 | نام سرور | اپراتور پیشنهادی | وضعیت پایداری | لینک اتصال |
 | :--- | :--- | :--- | :--- |
-| **پروکسی شماره ۹** | همراه اول و ایرانسل | 🟢 آنلاین (پشتیبانی استارلینک) | [🔗 **اتصال مستقیم به پروکسی ۹**](https://t.me/proxy?server=energyping.cfd&port=443&secret=dd600f9eb629468b9ac34834386a28af70) |
-| **پروکسی شماره ۱۱** | ایرانسل و وای‌فای | 🟢 آنلاین (تمدید خودکار) | [🔗 **اتصال مستقیم به پروکسی ۱۱**](https://t.me/proxy?server=limpac.shop&port=443&secret=dd35d238e7eabd2f059210441cdbb46786) |
-| **پروکسی شماره ۱۳** | همراه اول و مخابرات | 🟢 آنلاین (پینگ پایین) | [🔗 **اتصال مستقیم به پروکسی ۱۳**](https://t.me/proxy?server=salamiran.shop&port=443&secret=dd612f1e88da712f37c57bf53bd796072c) |
-| **پروکسی شماره ۱۵** | تمام اپراتورها | 🟢 آنلاین (پشتیبانی استارلینک) | [🔗 **اتصال مستقیم به پروکسی ۱۵**](https://t.me/proxy?server=forirani.shop&port=443&secret=dd2f72302976f17c5f1de5dd9dc96b1a6d) |
-| **پروکسی شماره ۱۷** | ایرانسل و رایتل | 🟢 آنلاین (تمدید خودکار) | [🔗 **اتصال مستقیم به پروکسی ۱۷**](https://t.me/proxy?server=roya-dream.shop&port=443&secret=dd3e2edd8ea2e96c38c1fd3c7ed773e0ce) |
-| **پروکسی شماره ۱۹** | سرور پشتیبان ویژه | 🟢 آنلاین (آپتایم ۱۰۰٪) | [🔗 **اتصال مستقیم به پروکسی ۱۹**](https://t.me/proxy?server=roya-dream1.shop&port=443&secret=dd762b0d65ea073b827db1fc44854c9522) |
+| **پروکسی شماره ۹** | همراه اول و ایرانسل | 🟢 آنلاین (پشتیبانی استارلینک) | <a href="tg://webproxy?server=energyping.cfd&secret=dd600f9eb629468b9ac34834386a28af70">🔗 <b>اتصال مستقیم به پروکسی ۹</b></a> |
+| **پروکسی شماره ۱۱** | ایرانسل و وای‌فای | 🟢 آنلاین (تمدید خودکار) | <a href="tg://webproxy?server=limpac.shop&secret=dd35d238e7eabd2f059210441cdbb46786">🔗 <b>اتصال مستقیم به پروکسی ۱۱</b></a> |
+| **پروکسی شماره ۱۳** | همراه اول و مخابرات | 🟢 آنلاین (پینگ پایین) | <a href="tg://webproxy?server=salamiran.shop&secret=dd612f1e88da712f37c57bf53bd796072c">🔗 <b>اتصال مستقیم به پروکسی ۱۳</b></a> |
+| **پروکسی شماره ۱۵** | تمام اپراتورها | 🟢 آنلاین (پشتیبانی استارلینک) | <a href="tg://webproxy?server=forirani.shop&secret=dd2f72302976f17c5f1de5dd9dc96b1a6d">🔗 <b>اتصال مستقیم به پروکسی ۱۵</b></a> |
+| **پروکسی شماره ۱۷** | ایرانسل و رایتل | 🟢 آنلاین (تمدید خودکار) | <a href="tg://webproxy?server=roya-dream.shop&secret=dd3e2edd8ea2e96c38c1fd3c7ed773e0ce">🔗 <b>اتصال مستقیم به پروکسی ۱۷</b></a> |
+| **پروکسی شماره ۱۹** | سرور پشتیبان ویژه | 🟢 آنلاین (آپتایم ۱۰۰٪) | <a href="tg://webproxy?server=roya-dream1.shop&secret=dd762b0d65ea073b827db1fc44854c9522">🔗 <b>اتصال مستقیم به پروکسی ۱۹</b></a> |
 
 📢 **کانال رسمی اطلاع‌رسانی و سرورهای جدید در تلگرام:**  
 👉 **[ورود به کانال تلگرام FastMTProto_Daily](https://t.me/FastMTProto_Daily)**
